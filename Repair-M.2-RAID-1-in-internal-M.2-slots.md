@@ -8,4 +8,4 @@ The following was with DS1821+. May not work on older models.
 4. Boot Synology.
 5. Run [Synology_HDD_db](https://github.com/007revad/Synology_HDD_db).
 6. Open Storage Manager.
-7. Click "repair now" on storage pool and select the unused NVMe drive.
+7. Click "repair now" on the M.2 storage pool and select the unused NVMe drive.
