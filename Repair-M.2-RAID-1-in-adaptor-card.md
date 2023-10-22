@@ -25,5 +25,5 @@ Steps I used to repair the NVMe RAID 1.
 4. Deactivated crashed NVMe drive.
 5. Rebooted.
 6. Ran [Synology_HDD_db](https://github.com/007revad/Synology_HDD_db).
-7. Was able to click "repair now" on storage pool and select the previously deactivated NVMe drive.
+7. Was able to click "repair now" on the M.2 storage pool and select the previously deactivated NVMe drive.
 8. Success!
