@@ -1,4 +1,6 @@
-How Synology Support repairs RAID
+**Note:** These steps are for DSM 6
+
+## How Synology Support repairs RAID
 
 1. Backup your data first!
 
