@@ -1,6 +1,8 @@
-The following was with DS1821+. May not work on older models.
+The following was with DS1821+. May **not** work on older models.
 
-How I repaired my NVMe RAID 1 after replacing a failed NVMe drive.
+_**Note:** The following requires your Synology NAS to have internal M.2 slots._
+
+### How I repaired my NVMe RAID 1 after replacing a failed NVMe drive.
 
 First I simulated a crashed NVMe storage pool.
 
