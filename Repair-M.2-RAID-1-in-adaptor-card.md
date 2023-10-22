@@ -1,8 +1,8 @@
 The following was with DS1821+. May not work on older models.
 
-Repairing NVMe RAID 1 after replacing a failed NVMe drive.
+How I repaired my NVMe RAID 1 after replacing a failed NVMe drive.
 
-Trigger a crashed NVMe storage pool.
+First I simulated a crashed NVMe storage pool.
 
 1. Shut down Synology.
 2. Removed 1 NVMe drive that was being used in a RAID 1 storage pool in E10M20-T1.
@@ -11,7 +11,7 @@ Trigger a crashed NVMe storage pool.
 5. Reinserted the NVMe drive.
 6. Booted Synology.
 
-Repair NVMe RAID 1.
+Steps I used to repair the NVMe RAID 1.
 
 1. Shut down Synology.
 2. Swapped NVMe drives' locations:
@@ -22,6 +22,6 @@ Repair NVMe RAID 1.
 3. Booted Synology.
 4. Deactivated crashed NVMe drive.
 5. Rebooted.
-6. Ran syno_hdd_db script.
+6. Ran [Synology_HDD_db](https://github.com/007revad/Synology_HDD_db).
 7. Was able to click "repair now" on storage pool and select the previously deactivated NVMe drive.
 8. Success!
