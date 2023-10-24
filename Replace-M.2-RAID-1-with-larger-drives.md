@@ -4,7 +4,7 @@ The following was tested on a DS1821+. It may not work on older models.
 
 ## Replace NVMe RAID 1 drives in internal M.2 slots with larger drives.
 
-1. Deactivate 1 of the NVMe drives.
+1. Deactivate 1 of the NVMe drives (If one has died select it).
 2. Shut down the Synology.
 3. Replace the deactivated NVMe drive with a larger NVMe drive.
 4. Boot the Synology.
