@@ -1,4 +1,6 @@
-The following was with DS1821+. May not work on older models.
+The following was tested on a DS1821+. It may not work on older models.
+
+Requires DSM 7.2 or later.
 
 ## Repair NVMe RAID 1 in internal M.2 slots.
 
