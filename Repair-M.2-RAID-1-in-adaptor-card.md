@@ -1,4 +1,6 @@
-The following was with DS1821+. May **not** work on older models.
+The following was tested on a DS1821+. May **not** work on older models.
+
+Requires DSM 7.2 or later.
 
 _**Note:** The following requires your Synology NAS to have internal M.2 slots._
 
