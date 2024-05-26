@@ -1,4 +1,4 @@
-The following was tested on a DS1821+. It may not work on older models.
+The following was tested on a DS1821+ and DS720+. It may not work on older models.
 
 **Note:** Requires DSM 7.2 or later.
 
