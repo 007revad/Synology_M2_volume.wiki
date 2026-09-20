@@ -1,4 +1,4 @@
-**Note:** These steps are for DSM 6
+**Note:** These steps are for DSM 6 (and DSM 7 with DSM 6 style "Classic RAID with a single volume" - i.e. No output from sudo lvs)
 
 ## How Synology Support repairs RAID
 
