@@ -10,7 +10,7 @@
 
    `sudo synospace --stop-all-spaces`
 
-   `sudo syno_poweroff_task -d`
+   `sudo syno_poweroff_task -d`  # For DSM 7 use: sudo synopoweroff -d
 
    `sudo mdadm -Sf /dev/md4`  # Replace md4 with correct md number
 
